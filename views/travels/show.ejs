@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title><%= travel.destination %></title>
+  </head>
+  <body>
+    <a class="travels-index-link" href="/travels/"><div class="index-link-text">Back to All Destinations</div></a>
+    <div class="travel-details">
+    <h1><%= travel.destination %></h1>
+    <p><%= travel.isVisited ? 'This destination is already been Visited!:))' : 'This destination is not visited yet :(' %></p>
+  <% if (travel.priority === 'high') { %>
+  <p>High Priority!</p>
+<% } else if (travel.priority === 'medium') { %>
+  <p>Medium Priority </p>
+<% } else { %>
+  <p>Low Priority</p>
+<% } %>
+</div>
+<div class="travel-actions">
+<form  class="delete-form" action="/travels/<%=travel.id%>?_method=DELETE" method="POST">
+  <button class="index-link-text" type="submit">Delete <%= travel.destination %></button>
+  </form>
+  <a  class="index-link-text" href="/travels/<%= travel.id %>/edit">Edit Log </a>
+</div>
+  </body>
+</html>

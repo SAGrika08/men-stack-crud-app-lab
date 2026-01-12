@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Create a Log</title>
+</head>
+<body>
+    <div class="index-header-div">
+<a class="index-link-text" href="/">Home</a>
+<a class="index-link-text" href="/travels">All Destinations</a>
+</div>
+<h1>Create a new Destination Log</h1>
+<form action="/travels" method="POST">
+ <label for="destination">Destination: </label>
+ <input type="text" name="destination" id="destination" />
+  <div class="checkbox-div">
+ <label for="isVisited"> Visited? </label>
+ <input type="checkbox" name="isVisited" id="isVisited" />
+ </div>
+ <label for="priority">Priority: </label>
+ <select name="priority" id="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+</select>
+<button type="submit"> Add Destination </button>
+</form>
+    
+</body>
+</html>

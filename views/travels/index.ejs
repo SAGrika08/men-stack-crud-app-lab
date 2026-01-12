@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Destinations</title>
+</head>
+<body>
+    <header class="index-header">
+    <div class="index-header-div">
+    <a class="index-link-text" href="/">Home</a>
+    <a class="index-link-text" href="/travels/new">Add Destination</a>
+    </div>
+    <h1>All Destinations</h1>
+    </header>
+<img
+     class="travel-pic"
+     src="https://cdn-icons-png.flaticon.com/128/201/201623.png"
+     alt="travel destination icon"
+   />
+    <!-- <a href="/travels/visited">Visited</a>
+    <a href="/travels/notvisited">Not Visited</a> -->
+
+    <ul>
+        <% travels.forEach(travel => { %>
+            <li>
+                <a class="destination-cards"href="/travels/<%= travel.id %>"><%= travel.destination %> </a>
+                <!-- <%= travel.visited ? 'Visited' : 'Not Visited' %> 
+                Priority: <%= travel.priority %> -->
+            </li>
+        <% }); %>
+    </ul>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+ @import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz@9..40&display=swap");
+
+  body {
+    background: #f4fbfa;
+   font-family: "DM Sans", sans-serif;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   max-width: 100vw;
+   display:flex;
+ }
+
+ h1 {
+  color: #1b7f79;
+   font-size: 3.6em;
+ }
+
+ p {
+  font-size: 1.1em;
+  color: #3a3a3a;
+  max-width: 600px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 12px auto 20px;
+}
+
+ footer {
+   font-size: 0.7em;
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   text-align: center;
+   padding: 10px;
+ }
+
+
+
+.travels-links {
+  display: flex;
+  gap: 20vw;                
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;     
+}
+  .travels-index-link {
+   text-decoration: none;
+ }
+
+ .index-link-text {
+   background-color: #ff7a59;
+  color: white;
+  padding: 15px 25px;
+  margin: 10px;
+  border-radius: 15px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.2em;
+  display: inline-block;
+   
+ }
+
+ .index-link-text:hover {
+   background-color: #ff9b82;
+   box-shadow: 0 5px #f47b5b;
+ }
+
+ .index-link-text:active {
+   background-color: #f47b5b;
+   box-shadow: 0 2.5px #ffbd59;
+ }
+
+  form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  background: white;
+  border: 2px solid #d7efec;
+  border-radius: 20px;
+
+  padding: 22px 24px;
+  width: min(520px, 92vw);
+  box-sizing: border-box;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  margin: 18px auto;
+}
+
+ .checkbox-div {
+    display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+ }
+
+ label {
+  font-weight: 700;
+  color: #1b7f79;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #d7efec;
+  box-sizing: border-box;
+  font-size: 1em;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: #1b7f79;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+
+  background-color: #ff7a59;
+  color: white;
+
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+
+  font-size: 1.05em;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff9b82;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.add-destination,
+.delete-button,
+.edit-text {
+  background-color: #ff7a59;
+  color: white;
+  text-transform: uppercase;
+
+  padding: 14px 18px;
+  border-radius: 15px;
+
+  font-size: 1.1em;
+  font-weight: bold;
+
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+.add-destination:hover,
+.delete-button:hover,
+.edit-text:hover {
+  background-color: #ff9b82;
+}
+
+.add-destination:active,
+.delete-button:active,
+.edit-text:active {
+  transform: translateY(1px);
+}
+.travel-details {
+  width: min(700px, 92vw);
+  background: white;
+  border: 2px solid #d7efec;
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+  .travel-actions {
+ width: min(700px, 92vw);
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: stretch;
+ }
+
+ .delete-form {
+    margin: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  width: auto;
+ }
+ 
+ .delete-button {
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 18px;  
+  font-size: 1.1em;     
+  margin: 0;
+}
+
+ .edit-text {
+  width: 50%;
+  min-height: 50px;
+}
+
+
+ ul {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+  gap: 18px;
+  padding: 0;
+  margin: 24px auto;
+  max-width: 900px;
+ }
+
+ li {
+   list-style: none;
+ }
+
+ .destination-cards {
+   display: flex;
+   flex-direction: column;
+   text-decoration: none;
+   color: #222;
+   width: 40px;
+   height: 70px;
+   background-color: white;
+   margin: 10px 15px;
+   padding: 30px 50px;
+   border-radius: 15px;
+   align-items: center;
+   justify-content: center;
+   border: 2.5px solid #f47b5b;
+ }
+
+ .destination-cards:hover {
+   border: 4px solid #f47b5b;
+ }
+
+ .destination-cards:active {
+   background-color: #a4cf5f67;
+   border: 2.5px solid #ffbd59;
+   color: gray;
+ }
+
+ .index-header {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.index-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1b7f79;
+  font-weight: 700;
+}
+
+ .index-header-div {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   width: 98%;
+ }
+
+.travel-pic {
+  width: 90px;
+  height: 90px;
+  margin-top: 18px;
+}

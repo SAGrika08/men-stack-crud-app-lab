@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <title>Edit Log</title>
+</head>
+<body>
+     <a class="travels-index-link" href="/travels/"><div class="index-link-text">Back to All Destinations</div></a>
+    <h1>Edit <%= travel.destination %></h1>
+ <form action="/travels/<%= travel.id%>?_method=PUT" method="POST">
+ <label for="destination">Destination: </label>
+ <input type="text" name="destination" id="destination" value="<%= travel.destination %>"/>
+ <div class="checkbox-div">
+ <label for="isVisited"> Visited? </label>
+ <input type="checkbox" name="isVisited" id="isVisited" <% if (travel.isVisited) { %>checked<% } %> >
+ </div>
+ <label for="priority">Priority: </label>
+ <select name="priority" id="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+</select>
+<button type="submit"> Update Log</button>
+</form>
+</body>
+</html>
